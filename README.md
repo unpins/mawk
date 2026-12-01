@@ -57,5 +57,5 @@ The [Releases](https://github.com/unpins/mawk/releases) page has standalone bina
 
 ## Build notes
 
-- **Windows:** a single `mawk.exe` targeting the mingw-w64 runtime. Command pipes (`cmd | getline`, `print | "cmd"`) run the command through `cmd.exe`, as `system()` does.
+- **Windows:** command pipes (`cmd | getline`, `print | "cmd"`) run the command through `cmd.exe`, as `system()` does.
 - **Tests:** mawk's test suite runs on native builds (0 failures under static-musl) and is skipped on cross targets the build host can't execute.
